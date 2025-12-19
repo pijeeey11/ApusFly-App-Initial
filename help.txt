@@ -1,0 +1,24 @@
+
+
+USAGE:
+  figma_agent [FLAGS] [ARGS]
+
+EXAMPLE:
+  figma_agent -g --file=/tmp/font.ttf --font_size=12 --postscript="Postscript Name" --family="Family Name" --style="Regular"
+  figma_agent -m --files=\[\"/tmp/font.ttf\", \"/tmp/font2.ttf\"\]
+  figma_agent -m --file=/tmp/font.ttf
+
+FLAGS:
+  -h, --help            Prints help information
+  -g, --generate_svg    Generate SVGs for a font file
+  -m, --metadata        Print metadata for a font file
+
+ARGS:
+  --file PATH           Path to font file (used for generating font metadata or font preview)
+  --files JSON          JSON array of paths to font files (used for generating font metadata)
+  --files_stdin         Read JSON array of font paths from stdin (used for generating font metadata)
+  --font_size NUMBER    Font size (used for generating font preview)
+  --postscript NAME     Font postscript name (used for generating font preview)
+  --family NAME         Font family name (used for generating font preview)
+  --style NAME          Font style name (used for generating font preview)
+

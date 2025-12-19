@@ -1,0 +1,2 @@
+[figma_agent] starting figma agent 125.10.8
+[figma_agent] exiting because the agent is already running.
